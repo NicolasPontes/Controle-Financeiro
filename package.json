@@ -1,0 +1,14 @@
+{
+  "name": "controle-financeiro",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NicolasPontes/Controle-Financeiro.git"
+  },
+  "license": "ISC"
+}
